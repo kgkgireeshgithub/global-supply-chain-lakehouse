@@ -1,0 +1,525 @@
+{
+    "project": "Global Supply Chain & Revenue Intelligence Platform",
+    "validation_type": "Raw source data validation",
+    "entities": {
+        "crm/customers": {
+            "file_count": 6,
+            "files": [
+                {
+                    "file": "batch_001.csv",
+                    "row_count": 50,
+                    "columns": [
+                        "customer_id",
+                        "customer_name",
+                        "email",
+                        "phone",
+                        "country",
+                        "city",
+                        "customer_segment",
+                        "registration_date",
+                        "credit_limit",
+                        "is_active"
+                    ]
+                },
+                {
+                    "file": "batch_002.csv",
+                    "row_count": 51,
+                    "columns": [
+                        "customer_id",
+                        "customer_name",
+                        "email",
+                        "phone",
+                        "country",
+                        "city",
+                        "customer_segment",
+                        "registration_date",
+                        "credit_limit",
+                        "is_active"
+                    ]
+                },
+                {
+                    "file": "batch_003.csv",
+                    "row_count": 3,
+                    "columns": [
+                        "customer_id",
+                        "customer_name",
+                        "email",
+                        "phone",
+                        "country",
+                        "city",
+                        "customer_segment",
+                        "registration_date",
+                        "credit_limit",
+                        "is_active"
+                    ]
+                },
+                {
+                    "file": "batch_004.csv",
+                    "row_count": 4,
+                    "columns": [
+                        "customer_id",
+                        "customer_name",
+                        "email",
+                        "phone",
+                        "country",
+                        "city",
+                        "customer_segment",
+                        "registration_date",
+                        "credit_limit",
+                        "is_active"
+                    ]
+                },
+                {
+                    "file": "batch_005.csv",
+                    "row_count": 3,
+                    "columns": [
+                        "customer_id",
+                        "customer_name",
+                        "email",
+                        "phone",
+                        "country",
+                        "city",
+                        "customer_segment",
+                        "registration_date",
+                        "credit_limit",
+                        "is_active"
+                    ]
+                },
+                {
+                    "file": "batch_006.csv",
+                    "row_count": 4,
+                    "columns": [
+                        "customer_id",
+                        "customer_name",
+                        "email",
+                        "phone",
+                        "country",
+                        "city",
+                        "customer_segment",
+                        "registration_date",
+                        "credit_limit",
+                        "is_active"
+                    ]
+                }
+            ],
+            "row_count": 115,
+            "required_columns": [
+                "customer_id"
+            ],
+            "errors": [],
+            "warnings": [
+                "Duplicate customer_id values: 4 duplicate key(s)",
+                "Found 1 blank field value(s). Review nullability before treating these as errors.",
+                "Blank customer email values: 1",
+                "Country values with leading/trailing spaces: 1"
+            ]
+        },
+        "erp/suppliers": {
+            "file_count": 2,
+            "files": [
+                {
+                    "file": "batch_001.csv",
+                    "row_count": 7,
+                    "columns": [
+                        "supplier_id",
+                        "supplier_name",
+                        "country",
+                        "contact_email",
+                        "supplier_status",
+                        "onboarded_date"
+                    ]
+                },
+                {
+                    "file": "batch_002.csv",
+                    "row_count": 8,
+                    "columns": [
+                        "supplier_id",
+                        "supplier_name",
+                        "country",
+                        "contact_email",
+                        "supplier_status",
+                        "onboarded_date"
+                    ]
+                }
+            ],
+            "row_count": 15,
+            "required_columns": [
+                "supplier_id"
+            ],
+            "errors": [],
+            "warnings": []
+        },
+        "erp/products": {
+            "file_count": 2,
+            "files": [
+                {
+                    "file": "batch_001.csv",
+                    "row_count": 30,
+                    "columns": [
+                        "product_id",
+                        "product_name",
+                        "category",
+                        "supplier_id",
+                        "unit_cost",
+                        "unit_price",
+                        "currency_code",
+                        "is_active",
+                        "launch_date"
+                    ]
+                },
+                {
+                    "file": "batch_002.csv",
+                    "row_count": 30,
+                    "columns": [
+                        "product_id",
+                        "product_name",
+                        "category",
+                        "supplier_id",
+                        "unit_cost",
+                        "unit_price",
+                        "currency_code",
+                        "is_active",
+                        "launch_date"
+                    ]
+                }
+            ],
+            "row_count": 60,
+            "required_columns": [
+                "product_id",
+                "supplier_id"
+            ],
+            "errors": [],
+            "warnings": []
+        },
+        "wms/warehouses": {
+            "file_count": 2,
+            "files": [
+                {
+                    "file": "batch_001.csv",
+                    "row_count": 4,
+                    "columns": [
+                        "warehouse_id",
+                        "warehouse_name",
+                        "country",
+                        "city",
+                        "warehouse_status"
+                    ]
+                },
+                {
+                    "file": "batch_002.csv",
+                    "row_count": 4,
+                    "columns": [
+                        "warehouse_id",
+                        "warehouse_name",
+                        "country",
+                        "city",
+                        "warehouse_status"
+                    ]
+                }
+            ],
+            "row_count": 8,
+            "required_columns": [
+                "warehouse_id"
+            ],
+            "errors": [],
+            "warnings": []
+        },
+        "erp/orders": {
+            "file_count": 2,
+            "files": [
+                {
+                    "file": "batch_001.csv",
+                    "row_count": 120,
+                    "columns": [
+                        "order_id",
+                        "customer_id",
+                        "order_date",
+                        "order_status",
+                        "currency_code",
+                        "sales_channel"
+                    ]
+                },
+                {
+                    "file": "batch_002.csv",
+                    "row_count": 120,
+                    "columns": [
+                        "order_id",
+                        "customer_id",
+                        "order_date",
+                        "order_status",
+                        "currency_code",
+                        "sales_channel"
+                    ]
+                }
+            ],
+            "row_count": 240,
+            "required_columns": [
+                "order_id",
+                "customer_id"
+            ],
+            "errors": [],
+            "warnings": []
+        },
+        "erp/order_items": {
+            "file_count": 2,
+            "files": [
+                {
+                    "file": "batch_001.csv",
+                    "row_count": 310,
+                    "columns": [
+                        "order_item_id",
+                        "order_id",
+                        "product_id",
+                        "quantity",
+                        "unit_price",
+                        "discount_amount"
+                    ]
+                },
+                {
+                    "file": "batch_002.csv",
+                    "row_count": 311,
+                    "columns": [
+                        "order_item_id",
+                        "order_id",
+                        "product_id",
+                        "quantity",
+                        "unit_price",
+                        "discount_amount"
+                    ]
+                }
+            ],
+            "row_count": 621,
+            "required_columns": [
+                "order_id",
+                "product_id",
+                "quantity"
+            ],
+            "errors": [],
+            "warnings": [
+                "Zero, negative or non-numeric quantity values: 1"
+            ]
+        },
+        "wms/shipments": {
+            "file_count": 2,
+            "files": [
+                {
+                    "file": "batch_001.csv",
+                    "row_count": 153,
+                    "columns": [
+                        "shipment_id",
+                        "order_id",
+                        "warehouse_id",
+                        "shipment_date",
+                        "expected_delivery_date",
+                        "actual_delivery_date",
+                        "shipment_status",
+                        "carrier_name",
+                        "tracking_number"
+                    ]
+                },
+                {
+                    "file": "batch_002.csv",
+                    "row_count": 153,
+                    "columns": [
+                        "shipment_id",
+                        "order_id",
+                        "warehouse_id",
+                        "shipment_date",
+                        "expected_delivery_date",
+                        "actual_delivery_date",
+                        "shipment_status",
+                        "carrier_name",
+                        "tracking_number"
+                    ]
+                }
+            ],
+            "row_count": 306,
+            "required_columns": [
+                "shipment_id",
+                "order_id",
+                "warehouse_id"
+            ],
+            "errors": [],
+            "warnings": []
+        },
+        "logistics/shipment_events": {
+            "file_count": 2,
+            "files": [
+                {
+                    "file": "batch_001.csv",
+                    "row_count": 456,
+                    "columns": [
+                        "event_id",
+                        "shipment_id",
+                        "source_event_id",
+                        "event_type",
+                        "event_time",
+                        "event_location",
+                        "event_description"
+                    ]
+                },
+                {
+                    "file": "batch_002.csv",
+                    "row_count": 457,
+                    "columns": [
+                        "event_id",
+                        "shipment_id",
+                        "source_event_id",
+                        "event_type",
+                        "event_time",
+                        "event_location",
+                        "event_description"
+                    ]
+                }
+            ],
+            "row_count": 913,
+            "required_columns": [
+                "shipment_id"
+            ],
+            "errors": [],
+            "warnings": []
+        },
+        "erp/invoices": {
+            "file_count": 2,
+            "files": [
+                {
+                    "file": "batch_001.csv",
+                    "row_count": 120,
+                    "columns": [
+                        "invoice_id",
+                        "order_id",
+                        "invoice_date",
+                        "due_date",
+                        "invoice_amount",
+                        "currency_code",
+                        "invoice_status"
+                    ]
+                },
+                {
+                    "file": "batch_002.csv",
+                    "row_count": 120,
+                    "columns": [
+                        "invoice_id",
+                        "order_id",
+                        "invoice_date",
+                        "due_date",
+                        "invoice_amount",
+                        "currency_code",
+                        "invoice_status"
+                    ]
+                }
+            ],
+            "row_count": 240,
+            "required_columns": [
+                "invoice_id",
+                "order_id"
+            ],
+            "errors": [],
+            "warnings": []
+        },
+        "erp/payments": {
+            "file_count": 2,
+            "files": [
+                {
+                    "file": "batch_001.csv",
+                    "row_count": 160,
+                    "columns": [
+                        "payment_id",
+                        "invoice_id",
+                        "payment_date",
+                        "payment_amount",
+                        "payment_method",
+                        "payment_status",
+                        "transaction_reference"
+                    ]
+                },
+                {
+                    "file": "batch_002.csv",
+                    "row_count": 161,
+                    "columns": [
+                        "payment_id",
+                        "invoice_id",
+                        "payment_date",
+                        "payment_amount",
+                        "payment_method",
+                        "payment_status",
+                        "transaction_reference"
+                    ]
+                }
+            ],
+            "row_count": 321,
+            "required_columns": [
+                "payment_id",
+                "invoice_id"
+            ],
+            "errors": [],
+            "warnings": []
+        }
+    },
+    "referential_integrity": [
+        {
+            "relationship": "erp/products.supplier_id -> erp/suppliers.supplier_id",
+            "invalid_reference_count": 0,
+            "blank_reference_count": 0,
+            "status": "PASS"
+        },
+        {
+            "relationship": "erp/orders.customer_id -> crm/customers.customer_id",
+            "invalid_reference_count": 0,
+            "blank_reference_count": 0,
+            "status": "PASS"
+        },
+        {
+            "relationship": "erp/order_items.order_id -> erp/orders.order_id",
+            "invalid_reference_count": 0,
+            "blank_reference_count": 0,
+            "status": "PASS"
+        },
+        {
+            "relationship": "erp/order_items.product_id -> erp/products.product_id",
+            "invalid_reference_count": 0,
+            "blank_reference_count": 0,
+            "status": "PASS"
+        },
+        {
+            "relationship": "wms/shipments.order_id -> erp/orders.order_id",
+            "invalid_reference_count": 0,
+            "blank_reference_count": 0,
+            "status": "PASS"
+        },
+        {
+            "relationship": "wms/shipments.warehouse_id -> wms/warehouses.warehouse_id",
+            "invalid_reference_count": 0,
+            "blank_reference_count": 0,
+            "status": "PASS"
+        },
+        {
+            "relationship": "logistics/shipment_events.shipment_id -> wms/shipments.shipment_id",
+            "invalid_reference_count": 0,
+            "blank_reference_count": 0,
+            "status": "PASS"
+        },
+        {
+            "relationship": "erp/invoices.order_id -> erp/orders.order_id",
+            "invalid_reference_count": 0,
+            "blank_reference_count": 0,
+            "status": "PASS"
+        },
+        {
+            "relationship": "erp/payments.invoice_id -> erp/invoices.invoice_id",
+            "invalid_reference_count": 0,
+            "blank_reference_count": 0,
+            "status": "PASS"
+        }
+    ],
+    "summary": {
+        "discovered_csv_files": 24,
+        "readable_csv_files": 24,
+        "total_rows": 2839,
+        "entity_count": 10,
+        "error_count": 0,
+        "warning_count": 5,
+        "overall_status": "PASS",
+        "note": "Warnings include intentional source-data quality issues. They are reported, not automatically corrected."
+    }
+}

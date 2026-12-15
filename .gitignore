@@ -34,3 +34,19 @@ temp/
 .DS_Store
 Thumbs.db
 data/delta_test/
+
+# Runtime-generated orchestration data
+data/orchestration/
+
+# Spark generated files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Temporary inspection files
+temperory_inspection_files/
+
+# Accidental empty files - preserve locally, exclude from Git
+/folder
+/in
+/src/ingestion/silver_ingestion.pyfor
