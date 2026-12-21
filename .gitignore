@@ -50,3 +50,9 @@ temperory_inspection_files/
 /folder
 /in
 /src/ingestion/silver_ingestion.pyfor
+
+# Local audit, backup and test data
+data/audit/
+data/backup/
+data/control/
+data/test_scd2/

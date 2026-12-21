@@ -54,6 +54,7 @@ def write_entity_audit(
     batch_id: str,
     result: dict,
     started_at: datetime,
+    audit_path: str | Path | None = None,
 ) -> None:
     """
     Persist one entity execution result into Delta audit table.
@@ -84,13 +85,18 @@ def write_entity_audit(
         schema=AUDIT_SCHEMA
     )
 
-    AUDIT_ROOT.parent.mkdir(
+    target_path = (
+        Path(audit_path)
+        if audit_path is not None
+        else AUDIT_ROOT
+    )
+
+    target_path.parent.mkdir(
         parents=True,
         exist_ok=True
     )
 
-    target = str(AUDIT_ROOT)
-
+    target = str(target_path)
     if DeltaTable.isDeltaTable(spark, target):
 
         (
