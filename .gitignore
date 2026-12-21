@@ -56,3 +56,14 @@ data/audit/
 data/backup/
 data/control/
 data/test_scd2/
+
+# Temporary development and diagnostic scripts
+/inspect_gold_for_mssql.py
+/scripts/diagnose_fact_sales_mismatches.py
+/scripts/inspect_fact_sales_business_rules.py
+/scripts/inspect_fact_sales_final_rules.py
+/scripts/inspect_fact_sales_sources.py
+/scripts/migrate_customer_dimension.py
+/scripts/prepare_scd2_lineage_target.py
+/scripts/prepare_scd2_test.py
+/scripts/validate_customer_dimension_v2.py
