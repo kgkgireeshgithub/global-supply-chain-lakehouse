@@ -149,7 +149,7 @@ SELECT
     ) AS on_time_delivery_pct,
     CAST(
         AVG(CASE
-            WHEN f.actual_delivery_date IS NOT NULL
+            WHEN f.is_delivered_late = 1
             THEN CAST(f.delivery_delay_days AS DECIMAL(18,2))
         END)
         AS DECIMAL(18,2)
